@@ -1,8 +1,8 @@
 # Ampome-APU-D1
 
-Pure-Rust single-binary GGUF LLM inference engine featuring **Double-Sandwich INT4 KV-Cache Offload**, **3-Tier (`VRAM -> RAM -> NVMe SSD`) Sparse MoE Streaming**, and **Tiered Cross-Generation CUDA Kernels** — designed to run 30B-class MoE and long-context Dense models smoothly on consumer GPUs (e.g. **6 GB VRAM + 16 GB RAM**).
+Pure-Rust single-binary GGUF LLM inference engine featuring Ampome's proprietary **Double-Sandwich INT4 KV-Cache Offload**, **3-Tier (`VRAM -> RAM -> NVMe SSD`) Sparse MoE Streaming**, and **Tiered Cross-Generation CUDA Kernels** — designed to run 30B-class MoE and long-context Dense models smoothly on consumer GPUs (e.g. **6 GB VRAM + 16 GB RAM**).
 
-纯 Rust 单二进制 GGUF 大模型推理引擎：集成 **双三明治 INT4 KV-Cache 卸载**、**`VRAM -> RAM -> NVMe SSD` 三级稀疏 MoE 分级流式调度** 与 **跨代通用 CUDA Kernel**，可在 6 GB 显存 + 16 GB 内存的消费级笔记本/台式机上流畅运行 30B 级 MoE 与长上下文稠密模型。
+纯 Rust 单二进制 GGUF 大模型推理引擎：集成Ampome特有 **双三明治 INT4 KV-Cache 卸载**、**`VRAM -> RAM -> NVMe SSD` 三级稀疏 MoE 分级流式调度** 与 **跨代通用 CUDA Kernel**，可在 6 GB 显存 + 16 GB 内存的消费级笔记本/台式机上流畅运行 30B 级 MoE 与长上下文稠密模型。
 
 ---
 
