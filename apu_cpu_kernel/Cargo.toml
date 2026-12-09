@@ -1,0 +1,11 @@
+[package]
+name = "apu_cpu_kernel"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "apu_cpu_kernel"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+rayon = "1"

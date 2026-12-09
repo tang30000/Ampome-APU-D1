@@ -1,0 +1,20 @@
+[package]
+name = "apu_infer"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["cuda"]
+cuda = ["candle-core/cuda", "candle-nn/cuda", "candle-transformers/cuda"]
+
+[dependencies]
+apu_cpu_kernel = { path = "../apu_cpu_kernel" }
+candle-core = "0.11.1"
+candle-nn = "0.11.1"
+candle-transformers = "0.11.1"
+tokenizers = { version = "0.22.2", default-features = false, features = ["fancy-regex"] }
+clap = { version = "4", features = ["derive"] }
+rayon = "1"
+half = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

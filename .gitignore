@@ -1,0 +1,19 @@
+# Build artifacts
+/target/
+target/
+**/*.rs.bk
+*.pdb
+*.log
+
+# Model weights & local tokenizers
+/models/
+*.gguf
+*.bin
+*.safetensors
+
+# Internal task notes
+branch1task.md
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
