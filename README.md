@@ -123,7 +123,16 @@ Ampome-APU-D1/
 │   ├── auto_tune.rs      # Runtime hardware probing & formula-based resource planner
 │   └── backend.rs        # AttentionBackend & MoeExpertBackend hardware abstraction traits
 ├── vendor/candle-core/   # Patched candle-core runtime support
+├── assets/               # Hardware concept renders
 ├── run_cli.bat           # Preset launcher & CLI flag passthrough
 ├── chat.bat              # Interactive model auto-discovery launcher
 └── serve.bat             # HTTP API server auto-discovery launcher
 ```
+
+---
+
+## Hardware Roadmap: `D1` (Digital) → `A1` (Analog M.2)
+
+`Ampome-APU-D1` is the **Digital** software/GPU+CPU co-execution baseline (`AttentionBackend` + `MoeExpertBackend`). The upcoming **Analog** silicon revision — **Ampome APU A1** — targets an M.2 2280 form-factor accelerator card with an analog crossbar compute core for ultra-low-energy INT4 KV-Cache & MoE co-processing:
+
+![Ampome APU A1 M.2 Concept Render](assets/ampome_apu_a1_m2.jpg)
